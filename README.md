@@ -7,6 +7,12 @@ persiste os chamados em PostgreSQL e permite listá-los, editá-los e removê-lo
 O projeto foi construído com a mesma stack e a mesma evolução incremental das
 práticas da disciplina de Sistemas Distribuídos.
 
+## Vídeo demonstrativo
+
+A apresentação completa do projeto, incluindo arquitetura, execução com Docker,
+funcionalidades, persistência, testes e integração contínua, está disponível no
+[vídeo demonstrativo do LabFix](https://1drv.ms/v/c/3d03574775babfad/IQAP3wyIqCMoTrXLkiBOgMp6AVOqcDTu4YklUheyim04vZI?e=tXXZhY).
+
 ## Documentação
 
 A documentação técnica detalhada está organizada na pasta [`docs`](docs/README.md),
